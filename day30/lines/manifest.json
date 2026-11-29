@@ -1,0 +1,192 @@
+{
+ "level": "b2",
+ "day": 30,
+ "count": 23,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "fr-b2-day30-s01",
+   "fr": "Omar, nous voici à la fin du niveau quatre.",
+   "ar": "عمر، وصلنا لنهاية المستوى الرابع",
+   "bytes": 24192
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "fr-b2-day30-s02",
+   "fr": "Ça passe vite. J'ai du mal à y croire.",
+   "ar": "بيعدي بسرعة. بصعوبة بصدق",
+   "bytes": 26112
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "fr-b2-day30-s03",
+   "fr": "En résumé, qu'est-ce que tu retiens de ce parcours ?",
+   "ar": "باختصار إيه اللي بتاخده من المشوار ده؟",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "fr-b2-day30-s04",
+   "fr": "Que plus on pratique, mieux on parle.",
+   "ar": "إن كل ما نتمرن نتكلم أحسن",
+   "bytes": 20352
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "fr-b2-day30-s05",
+   "fr": "Pour ma part, j'ai enfin compris le conditionnel passé.",
+   "ar": "أنا فهمت أخيراً الـ conditionnel passé",
+   "bytes": 29184
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "fr-b2-day30-s06",
+   "fr": "Il m'aurait fallu plus de temps pour cela.",
+   "ar": "كنت محتاج وقت أكتر لده",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "fr-b2-day30-s07",
+   "fr": "Tu aurais pu me demander de l'aide.",
+   "ar": "كان ممكن تطلب مساعدتي",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "fr-b2-day30-s08",
+   "fr": "Je l'ai fait finalement, et ça m'a beaucoup aidé.",
+   "ar": "عملتها في الآخر وساعدتني كتير",
+   "bytes": 27264
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "fr-b2-day30-s09",
+   "fr": "Nous avons lu des romans et suivi des débats.",
+   "ar": "قرينا روايات وتابعنا مناظرات",
+   "bytes": 26688
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "fr-b2-day30-s10",
+   "fr": "Et rédigé des rapports comme de vrais professionnels.",
+   "ar": "وكتبنا تقارير زي المحترفين",
+   "bytes": 26688
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "fr-b2-day30-s11",
+   "fr": "Ce qui m'a le plus plu, ce sont les expressions idiomatiques.",
+   "ar": "اللي عجبني أكتر هو التعابير الاصطلاحية",
+   "bytes": 30912
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "fr-b2-day30-s12",
+   "fr": "Ça coûte les yeux de la tête de les apprendre toutes !",
+   "ar": "تعلمها كلها مكلف جداً!",
+   "bytes": 23424
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "fr-b2-day30-s13",
+   "fr": "Ha ! Après la pluie, le beau temps.",
+   "ar": "ها! بعد الشدة فرج",
+   "bytes": 19968
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "fr-b2-day30-s14",
+   "fr": "Quoi qu'il en soit, je suis fier de nous.",
+   "ar": "مهما كان فأنا فخور بينا",
+   "bytes": 21504
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "fr-b2-day30-s15",
+   "fr": "Moi aussi. Je ne pensais pas arriver jusque-là.",
+   "ar": "وأنا كمان. ماكنتش متخيلة أوصل لهنا",
+   "bytes": 24192
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "fr-b2-day30-s16",
+   "fr": "Le niveau avancé sera plus exigeant.",
+   "ar": "المستوى المتقدم هيبقى أكتر تطلباً",
+   "bytes": 22272
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "fr-b2-day30-s17",
+   "fr": "Nous avons tout intérêt à nous préparer.",
+   "ar": "من مصلحتنا نجهز",
+   "bytes": 19392
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "fr-b2-day30-s18",
+   "fr": "Je propose de lire un article par jour.",
+   "ar": "أقترح نقرا مقال كل يوم",
+   "bytes": 21504
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "fr-b2-day30-s19",
+   "fr": "Et de les résumer à l'oral.",
+   "ar": "ونلخصه شفوي",
+   "bytes": 16512
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "fr-b2-day30-s20",
+   "fr": "Excellente idée. Cela dit, il faudra aussi du repos.",
+   "ar": "فكرة ممتازة. ومع كده هنحتاج راحة",
+   "bytes": 32448
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "fr-b2-day30-s21",
+   "fr": "Bien sûr, quelques jours de vacances s'imposent.",
+   "ar": "طبعاً بعض أيام الإجازة ضرورية",
+   "bytes": 24192
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "fr-b2-day30-s22",
+   "fr": "Je tiens à te remercier pour ta patience.",
+   "ar": "حابب أشكرك على صبرك",
+   "bytes": 19968
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "fr-b2-day30-s23",
+   "fr": "C'est réciproque. À très bientôt pour la suite !",
+   "ar": "ده متبادل. نشوفك قريب للمرحلة الجاية!",
+   "bytes": 24192
+  }
+ ]
+}

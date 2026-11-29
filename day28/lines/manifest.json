@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "fr-b2-day28-s01",
+   "fr": "En résumé, le projet a atteint ses objectifs.",
+   "ar": "باختصار المشروع حقق أهدافه",
+   "bytes": 27648
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "fr-b2-day28-s02",
+   "fr": "Le rapport met en évidence trois problèmes majeurs.",
+   "ar": "التقرير بيبرز تلات مشاكل كبيرة",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "fr-b2-day28-s03",
+   "fr": "Les chiffres montrent une nette amélioration.",
+   "ar": "الأرقام بتبين تحسن واضح",
+   "bytes": 21888
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "fr-b2-day28-s04",
+   "fr": "Pour conclure, je voudrais remercier toute l'équipe.",
+   "ar": "في الختام أحب أشكر الفريق كله",
+   "bytes": 24768
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "fr-b2-day28-s05",
+   "fr": "L'étude s'appuie sur un échantillon de mille personnes.",
+   "ar": "الدراسة بتعتمد على عينة ألف شخص",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "fr-b2-day28-s06",
+   "fr": "Ce document présente les principales conclusions.",
+   "ar": "الوثيقة دي بتعرض أهم الاستنتاجات",
+   "bytes": 26304
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "fr-b2-day28-s07",
+   "fr": "Il en ressort que la demande a doublé.",
+   "ar": "يتبين إن الطلب اتضاعف",
+   "bytes": 21888
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "fr-b2-day28-s08",
+   "fr": "Nous recommandons de poursuivre cette démarche.",
+   "ar": "بنوصي بالاستمرار في الطريقة دي",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "fr-b2-day28-s09",
+   "fr": "Je me permets de vous rappeler les points essentiels.",
+   "ar": "أسمح لنفسي أفكركم بالنقاط الأساسية",
+   "bytes": 23232
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "fr-b2-day28-s10",
+   "fr": "En définitive, tout dépend de nos choix.",
+   "ar": "في النهاية كل حاجة تعتمد على اختياراتنا",
+   "bytes": 22848
+  }
+ ]
+}

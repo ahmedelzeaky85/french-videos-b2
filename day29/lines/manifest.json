@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "fr-b2-day29-s01",
+   "fr": "À condition que vous soyez à l'heure, nous partirons ensemble.",
+   "ar": "بشرط تكونوا في الميعاد هنمشي مع بعض",
+   "bytes": 30144
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "fr-b2-day29-s02",
+   "fr": "Plus je pratique, mieux je parle.",
+   "ar": "كل ما أتمرن بتكلم أحسن",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "fr-b2-day29-s03",
+   "fr": "Il a déclaré qu'il n'avait rien su.",
+   "ar": "صرح إنه ماكانش يعرف حاجة",
+   "bytes": 20544
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "fr-b2-day29-s04",
+   "fr": "J'aurais aimé venir, mais j'étais occupé.",
+   "ar": "كنت أتمنى أجي بس كنت مشغول",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "fr-b2-day29-s05",
+   "fr": "La personne dont je t'ai parlé arrive demain.",
+   "ar": "الشخص اللي كلمتك عنه جاي بكره",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "fr-b2-day29-s06",
+   "fr": "Force est de reconnaître que c'est difficile.",
+   "ar": "لازم نعترف إنه صعب",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "fr-b2-day29-s07",
+   "fr": "Il s'est fait remarquer par son talent.",
+   "ar": "لفت الأنظار بموهبته",
+   "bytes": 17664
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "fr-b2-day29-s08",
+   "fr": "Nous avons fini par trouver un accord.",
+   "ar": "في الآخر وصلنا لاتفاق",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "fr-b2-day29-s09",
+   "fr": "Quoi qu'il en soit, je vous remercie.",
+   "ar": "مهما كان الأمر أشكركم",
+   "bytes": 19008
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "fr-b2-day29-s10",
+   "fr": "Ce roman se lit avec plaisir.",
+   "ar": "الرواية دي بتتقرا بمتعة",
+   "bytes": 18432
+  }
+ ]
+}
