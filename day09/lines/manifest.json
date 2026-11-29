@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "fr-b2-day09-s01",
+   "fr": "Selon les premières informations, il n'y a pas de victimes.",
+   "ar": "حسب المعلومات الأولية مفيش ضحايا",
+   "bytes": 28608
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "fr-b2-day09-s02",
+   "fr": "Le gouvernement a dévoilé un nouveau plan économique.",
+   "ar": "الحكومة كشفت خطة اقتصادية جديدة",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "fr-b2-day09-s03",
+   "fr": "Cette affaire fait la une des journaux.",
+   "ar": "القضية دي على صدر الجرايد",
+   "bytes": 20928
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "fr-b2-day09-s04",
+   "fr": "Les négociations ont abouti à un accord.",
+   "ar": "المفاوضات انتهت باتفاق",
+   "bytes": 25728
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "fr-b2-day09-s05",
+   "fr": "La polémique ne cesse d'enfler.",
+   "ar": "الجدل مش بيبطل يكبر",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "fr-b2-day09-s06",
+   "fr": "Un sondage révèle que la majorité est contre.",
+   "ar": "استطلاع بيكشف إن الأغلبية ضد",
+   "bytes": 25152
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "fr-b2-day09-s07",
+   "fr": "Le journaliste a enquêté pendant des mois.",
+   "ar": "الصحفي حقق شهور",
+   "bytes": 26688
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "fr-b2-day09-s08",
+   "fr": "Les prix ont grimpé de dix pour cent.",
+   "ar": "الأسعار طلعت عشرة في المية",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "fr-b2-day09-s09",
+   "fr": "L'opposition réclame la démission du ministre.",
+   "ar": "المعارضة بتطالب باستقالة الوزير",
+   "bytes": 26112
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "fr-b2-day09-s10",
+   "fr": "Restez informés grâce à notre édition spéciale.",
+   "ar": "ابقوا على اطلاع بفضل نسختنا الخاصة",
+   "bytes": 25344
+  }
+ ]
+}

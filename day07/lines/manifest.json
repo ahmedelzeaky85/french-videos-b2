@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "fr-b2-day07-s01",
+   "fr": "Il a affirmé qu'il n'était pas au courant.",
+   "ar": "أكد إنه مكنش عارف",
+   "bytes": 22272
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "fr-b2-day07-s02",
+   "fr": "Elle a reconnu avoir commis une erreur.",
+   "ar": "اعترفت إنها غلطت",
+   "bytes": 20544
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "fr-b2-day07-s03",
+   "fr": "Le ministre a annoncé que la mesure serait retirée.",
+   "ar": "الوزير أعلن إن القرار هيتسحب",
+   "bytes": 26304
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "fr-b2-day07-s04",
+   "fr": "Il m'a demandé de lui expliquer ce qui s'était passé.",
+   "ar": "طلب مني أشرحله اللي حصل",
+   "bytes": 28224
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "fr-b2-day07-s05",
+   "fr": "Elle nie avoir pris cet argent.",
+   "ar": "بتنكر إنها خدت الفلوس دي",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "fr-b2-day07-s06",
+   "fr": "Les témoins ont déclaré avoir vu un homme s'enfuir.",
+   "ar": "الشهود قالوا إنهم شافوا راجل بيهرب",
+   "bytes": 25728
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "fr-b2-day07-s07",
+   "fr": "Il a suggéré que nous remettions la réunion.",
+   "ar": "اقترح نأجل الاجتماع",
+   "bytes": 22464
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "fr-b2-day07-s08",
+   "fr": "On m'a rapporté qu'il avait démissionné.",
+   "ar": "اتقالي إنه استقال",
+   "bytes": 19392
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "fr-b2-day07-s09",
+   "fr": "Elle a insisté pour que nous restions dîner.",
+   "ar": "أصرت إننا نفضل على العشا",
+   "bytes": 22464
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "fr-b2-day07-s10",
+   "fr": "Il a avoué qu'il s'était trompé de chemin.",
+   "ar": "اعترف إنه غلط في الطريق",
+   "bytes": 21312
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "fr-b2-day08-s01",
+   "fr": "Il me semble que cette solution est insuffisante.",
+   "ar": "يبدو لي إن الحل ده مش كفاية",
+   "bytes": 27648
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "fr-b2-day08-s02",
+   "fr": "Je ne suis pas convaincu par cet argument.",
+   "ar": "مش مقتنع بالحجة دي",
+   "bytes": 20544
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "fr-b2-day08-s03",
+   "fr": "Cela dit, il faut reconnaître ses efforts.",
+   "ar": "ومع كده لازم نعترف بمجهوده",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "fr-b2-day08-s04",
+   "fr": "Il est à craindre que la situation empire.",
+   "ar": "يُخشى إن الوضع يسوء",
+   "bytes": 21504
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "fr-b2-day08-s05",
+   "fr": "Je dirais plutôt que c'est une question de temps.",
+   "ar": "أقول إنها مسألة وقت",
+   "bytes": 17664
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "fr-b2-day08-s06",
+   "fr": "Loin de moi l'idée de vous contredire.",
+   "ar": "بعيد عني إني أعارضك",
+   "bytes": 19968
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "fr-b2-day08-s07",
+   "fr": "Force est de constater que les résultats sont décevants.",
+   "ar": "لازم نقر إن النتايج مخيبة",
+   "bytes": 29952
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "fr-b2-day08-s08",
+   "fr": "À vrai dire, je m'attendais à mieux.",
+   "ar": "بصراحة كنت متوقع أحسن",
+   "bytes": 20544
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "fr-b2-day08-s09",
+   "fr": "D'une certaine façon, vous avez raison.",
+   "ar": "بشكل ما معاك حق",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "fr-b2-day08-s10",
+   "fr": "Mon sentiment est que nous devrions attendre.",
+   "ar": "إحساسي إننا نستنى",
+   "bytes": 23232
+  }
+ ]
+}
