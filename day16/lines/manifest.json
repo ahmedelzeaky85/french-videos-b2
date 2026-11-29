@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "fr-b2-day16-s01",
+   "fr": "L'intelligence artificielle transforme notre quotidien.",
+   "ar": "الذكاء الاصطناعي بيغير حياتنا اليومية",
+   "bytes": 27264
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "fr-b2-day16-s02",
+   "fr": "Les chercheurs ont mis au point un nouveau vaccin.",
+   "ar": "الباحثين طوروا لقاح جديد",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "fr-b2-day16-s03",
+   "fr": "Cette découverte pourrait révolutionner la médecine.",
+   "ar": "الاكتشاف ده ممكن يغير الطب",
+   "bytes": 28032
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "fr-b2-day16-s04",
+   "fr": "Les données personnelles doivent être protégées.",
+   "ar": "البيانات الشخصية لازم تتحمي",
+   "bytes": 23232
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "fr-b2-day16-s05",
+   "fr": "Les voitures électriques se développent rapidement.",
+   "ar": "العربيات الكهربائية بتتطور بسرعة",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "fr-b2-day16-s06",
+   "fr": "Cet appareil fonctionne grâce à l'énergie solaire.",
+   "ar": "الجهاز ده بيشتغل بالطاقة الشمسية",
+   "bytes": 25344
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "fr-b2-day16-s07",
+   "fr": "Les robots remplacent peu à peu certains métiers.",
+   "ar": "الروبوتات بتحل محل بعض الوظائف شوية بشوية",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "fr-b2-day16-s08",
+   "fr": "Il est difficile de prévoir les conséquences.",
+   "ar": "صعب نتوقع العواقب",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "fr-b2-day16-s09",
+   "fr": "Les scientifiques lancent l'alerte sur le climat.",
+   "ar": "العلماء بيدقوا ناقوس الخطر بخصوص المناخ",
+   "bytes": 24192
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "fr-b2-day16-s10",
+   "fr": "Cette expérience a donné des résultats surprenants.",
+   "ar": "التجربة دي إدت نتايج مفاجئة",
+   "bytes": 25344
+  }
+ ]
+}

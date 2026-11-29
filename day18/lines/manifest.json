@@ -1,0 +1,200 @@
+{
+ "level": "b2",
+ "day": 18,
+ "count": 24,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "fr-b2-day18-s01",
+   "fr": "Omar, tu as lu le roman dont tout le monde parle ?",
+   "ar": "عمر، قريت الرواية اللي الكل بيتكلم عنها؟",
+   "bytes": 23232
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "fr-b2-day18-s02",
+   "fr": "Oui, je l'ai lu d'une traite pendant le week-end.",
+   "ar": "أيوه، قريتها في جلسة واحدة في الويك إند",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "fr-b2-day18-s03",
+   "fr": "Qu'en as-tu pensé ?",
+   "ar": "إيه رأيك فيها؟",
+   "bytes": 12288
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "fr-b2-day18-s04",
+   "fr": "Le style de l'auteur est à la fois simple et poétique.",
+   "ar": "أسلوب المؤلف بسيط وشاعري",
+   "bytes": 32832
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "fr-b2-day18-s05",
+   "fr": "Moi, j'ai été touchée par la fin du livre.",
+   "ar": "أنا اتأثرت بنهاية الكتاب",
+   "bytes": 21312
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "fr-b2-day18-s06",
+   "fr": "Il me semble que le héros évolue beaucoup.",
+   "ar": "يبدو لي إن البطل بيتطور كتير",
+   "bytes": 23808
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "fr-b2-day18-s07",
+   "fr": "Oui, il se heurte à de nombreux obstacles.",
+   "ar": "أيوه، بيصطدم بعقبات كتير",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "fr-b2-day18-s08",
+   "fr": "L'auteur y décrit la société de son époque avec finesse.",
+   "ar": "المؤلف بيصف مجتمع عصره بدقة",
+   "bytes": 29568
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "fr-b2-day18-s09",
+   "fr": "Je regrette de ne pas l'avoir lu plus tôt.",
+   "ar": "أندم إني ماقريتهاش بدري",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "fr-b2-day18-s10",
+   "fr": "Tu aurais dû, il a reçu un prix littéraire.",
+   "ar": "كان لازم، خدت جايزة أدبية",
+   "bytes": 20352
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "fr-b2-day18-s11",
+   "fr": "Savais-tu qu'il va être adapté au cinéma ?",
+   "ar": "كنت عارف إنها هتتحول لفيلم؟",
+   "bytes": 19584
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "fr-b2-day18-s12",
+   "fr": "Non, il paraît que le tournage commence en mars.",
+   "ar": "لأ، يظهر التصوير بيبدأ في مارس",
+   "bytes": 25728
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "fr-b2-day18-s13",
+   "fr": "J'ai peur que le film déçoive.",
+   "ar": "خايفة الفيلم يخيب الأمل",
+   "bytes": 18624
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "fr-b2-day18-s14",
+   "fr": "Souvent, l'adaptation ne rend pas toute la richesse du texte.",
+   "ar": "غالباً الاقتباس مابينقلش ثراء النص",
+   "bytes": 33984
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "fr-b2-day18-s15",
+   "fr": "Autant relire le livre alors.",
+   "ar": "يبقى نعيد قراءة الكتاب",
+   "bytes": 17472
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "fr-b2-day18-s16",
+   "fr": "Pourquoi pas ? On pourrait en discuter avec le groupe de lecture.",
+   "ar": "ليه لأ؟ ممكن نتناقش مع مجموعة القراءة",
+   "bytes": 31488
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "fr-b2-day18-s17",
+   "fr": "Bonne idée. Quand se réunit-il ?",
+   "ar": "فكرة كويسة. بيتجمعوا إمتى؟",
+   "bytes": 22272
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "fr-b2-day18-s18",
+   "fr": "Chaque premier jeudi du mois.",
+   "ar": "كل أول خميس في الشهر",
+   "bytes": 16704
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "fr-b2-day18-s19",
+   "fr": "Je tiens à y participer cette fois.",
+   "ar": "حابة أشارك المرة دي",
+   "bytes": 19584
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "fr-b2-day18-s20",
+   "fr": "Je t'enverrai l'adresse.",
+   "ar": "هبعتلك العنوان",
+   "bytes": 13248
+  },
+  {
+   "line": 21,
+   "file": "day18-line021.mp3",
+   "sentence_id": "fr-b2-day18-s21",
+   "fr": "Merci. Tu recommandes un autre auteur ?",
+   "ar": "شكراً. توصي بمؤلف تاني؟",
+   "bytes": 20352
+  },
+  {
+   "line": 22,
+   "file": "day18-line022.mp3",
+   "sentence_id": "fr-b2-day18-s22",
+   "fr": "Si tu aimes ce genre, essaie ses premiers romans.",
+   "ar": "لو بتحب النوع ده جرب أول رواياته",
+   "bytes": 22848
+  },
+  {
+   "line": 23,
+   "file": "day18-line023.mp3",
+   "sentence_id": "fr-b2-day18-s23",
+   "fr": "Je les chercherai à la bibliothèque.",
+   "ar": "هدور عليهم في المكتبة",
+   "bytes": 18048
+  },
+  {
+   "line": 24,
+   "file": "day18-line024.mp3",
+   "sentence_id": "fr-b2-day18-s24",
+   "fr": "Bonne lecture, alors !",
+   "ar": "قراءة ممتعة إذن!",
+   "bytes": 12672
+  }
+ ]
+}
