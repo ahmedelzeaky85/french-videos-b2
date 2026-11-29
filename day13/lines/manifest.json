@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "fr-b2-day13-s01",
+   "fr": "Il vient de partir, vous l'avez manqué de peu.",
+   "ar": "لسه ماشي، فاتك بصعوبة",
+   "bytes": 22848
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "fr-b2-day13-s02",
+   "fr": "Elle était en train de dormir quand le téléphone a sonné.",
+   "ar": "كانت بتنام لما التليفون رن",
+   "bytes": 26112
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "fr-b2-day13-s03",
+   "fr": "J'ai beau essayer, je n'y arrive pas.",
+   "ar": "مهما حاولت مش بنجح",
+   "bytes": 19968
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "fr-b2-day13-s04",
+   "fr": "À peine étions-nous sortis qu'il s'est mis à pleuvoir.",
+   "ar": "ما كدنا نخرج حتى بدأت تمطر",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "fr-b2-day13-s05",
+   "fr": "Il a fini par accepter notre proposition.",
+   "ar": "في الآخر وافق على عرضنا",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "fr-b2-day13-s06",
+   "fr": "Elle ne cessait de parler de son voyage.",
+   "ar": "ماكانتش بتبطل تتكلم عن رحلتها",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "fr-b2-day13-s07",
+   "fr": "Une fois arrivés, nous avons déposé nos valises.",
+   "ar": "بعد ما وصلنا حطينا الشنط",
+   "bytes": 26112
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "fr-b2-day13-s08",
+   "fr": "Sitôt qu'il a entendu la nouvelle, il a téléphoné.",
+   "ar": "أول ما سمع الخبر اتصل",
+   "bytes": 23232
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "fr-b2-day13-s09",
+   "fr": "Pendant des années, il a vécu à l'étranger.",
+   "ar": "لسنين عاش في الخارج",
+   "bytes": 23808
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "fr-b2-day13-s10",
+   "fr": "Nous venions de nous installer quand tout a changé.",
+   "ar": "كنا لسه مستقرين لما كل حاجة اتغيرت",
+   "bytes": 26304
+  }
+ ]
+}
