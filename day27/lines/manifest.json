@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "fr-b2-day27-s01",
+   "fr": "Il vaut mieux crever l'abcès que de laisser traîner.",
+   "ar": "الأحسن نواجه المشكلة بدل ما نسيبها",
+   "bytes": 21888
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "fr-b2-day27-s02",
+   "fr": "Elle m'a présenté à ses collègues avec gentillesse.",
+   "ar": "عرفتني على زمايلها بلطف",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "fr-b2-day27-s03",
+   "fr": "Il est important de savoir écouter l'autre.",
+   "ar": "مهم نعرف نسمع التاني",
+   "bytes": 25728
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "fr-b2-day27-s04",
+   "fr": "Nous avons perdu contact depuis des années.",
+   "ar": "فقدنا الاتصال من سنين",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "fr-b2-day27-s05",
+   "fr": "Elle s'est confiée à moi hier soir.",
+   "ar": "فضفضت ليا امبارح بالليل",
+   "bytes": 17472
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "fr-b2-day27-s06",
+   "fr": "Les voisins se sont mobilisés pour l'aider.",
+   "ar": "الجيران اتحركوا يساعدوه",
+   "bytes": 20928
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "fr-b2-day27-s07",
+   "fr": "Il a du mal à s'intégrer dans le groupe.",
+   "ar": "بيلاقي صعوبة يندمج مع المجموعة",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "fr-b2-day27-s08",
+   "fr": "Cette amitié a résisté à l'épreuve du temps.",
+   "ar": "الصداقة دي صمدت قدام الزمن",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "fr-b2-day27-s09",
+   "fr": "Je tiens à m'excuser pour mon comportement.",
+   "ar": "حابب أعتذر عن تصرفي",
+   "bytes": 19392
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "fr-b2-day27-s10",
+   "fr": "Il suffit parfois d'un simple geste pour réconcilier.",
+   "ar": "ساعات بيكفي تصرف بسيط للمصالحة",
+   "bytes": 26688
+  }
+ ]
+}

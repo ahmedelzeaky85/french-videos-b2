@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "fr-b2-day25-s01",
+   "fr": "Il pleut des cordes.",
+   "ar": "بتمطر جامد",
+   "bytes": 17664
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "fr-b2-day25-s02",
+   "fr": "Ce n'est pas la mer à boire.",
+   "ar": "مش مستحيل",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "fr-b2-day25-s03",
+   "fr": "Elle a un cœur d'or.",
+   "ar": "قلبها ذهب",
+   "bytes": 17472
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "fr-b2-day25-s04",
+   "fr": "Je n'ai pas fermé l'œil de la nuit.",
+   "ar": "ماغمضتش عيني طول الليل",
+   "bytes": 16512
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "fr-b2-day25-s05",
+   "fr": "Il y a anguille sous roche.",
+   "ar": "في حاجة مش مفهومة",
+   "bytes": 14784
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "fr-b2-day25-s06",
+   "fr": "Tu me casses les pieds !",
+   "ar": "بتزهقني!",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "fr-b2-day25-s07",
+   "fr": "Après la pluie, le beau temps.",
+   "ar": "بعد الشدة فرج",
+   "bytes": 17472
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "fr-b2-day25-s08",
+   "fr": "Il a pris ses jambes à son cou.",
+   "ar": "جري بأقصى سرعة",
+   "bytes": 17088
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "fr-b2-day25-s09",
+   "fr": "Ça coûte les yeux de la tête.",
+   "ar": "ده غالي جداً",
+   "bytes": 19584
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "fr-b2-day25-s10",
+   "fr": "Il est tombé dans les pommes.",
+   "ar": "أغمي عليه",
+   "bytes": 14784
+  }
+ ]
+}
