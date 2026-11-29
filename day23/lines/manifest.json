@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "fr-b2-day23-s01",
+   "fr": "J'étais bouleversé par la nouvelle.",
+   "ar": "اتأثرت جداً بالخبر",
+   "bytes": 20928
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "fr-b2-day23-s02",
+   "fr": "Elle ne parvenait pas à cacher sa joie.",
+   "ar": "ماقدرتش تخبي فرحتها",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "fr-b2-day23-s03",
+   "fr": "Je regrette de ne pas l'avoir dit plus tôt.",
+   "ar": "أندم إني ماقولتش أبكر",
+   "bytes": 18432
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "fr-b2-day23-s04",
+   "fr": "Il éprouvait une profonde reconnaissance.",
+   "ar": "كان حاسس بامتنان عميق",
+   "bytes": 23232
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "fr-b2-day23-s05",
+   "fr": "Cette musique me met la chair de poule.",
+   "ar": "الموسيقى دي بتقشعرلي بدني",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "fr-b2-day23-s06",
+   "fr": "Je suis partagé entre deux choix.",
+   "ar": "أنا محتار بين اختيارين",
+   "bytes": 19392
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "fr-b2-day23-s07",
+   "fr": "Elle a eu le cœur brisé.",
+   "ar": "اتكسر قلبها",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "fr-b2-day23-s08",
+   "fr": "Ça m'a fait un bien fou de te voir.",
+   "ar": "كان مفيد جداً إني شفتك",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "fr-b2-day23-s09",
+   "fr": "Il garde un souvenir ému de cette journée.",
+   "ar": "محتفظ بذكرى مؤثرة للنهار ده",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "fr-b2-day23-s10",
+   "fr": "J'ai du mal à croire ce qui m'arrive.",
+   "ar": "بصعوبة بصدق اللي بيحصلي",
+   "bytes": 22272
+  }
+ ]
+}

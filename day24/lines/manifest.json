@@ -1,0 +1,192 @@
+{
+ "level": "b2",
+ "day": 24,
+ "count": 23,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "fr-b2-day24-s01",
+   "fr": "Omar, tu as vu l'annonce du gouvernement ce matin ?",
+   "ar": "عمر، شفت إعلان الحكومة الصبح؟",
+   "bytes": 25728
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "fr-b2-day24-s02",
+   "fr": "Oui, une hausse des impôts est prévue dès janvier.",
+   "ar": "أيوه، زيادة في الضرايب متوقعة من يناير",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "fr-b2-day24-s03",
+   "fr": "Selon les experts, le pouvoir d'achat va encore baisser.",
+   "ar": "حسب الخبراء القوة الشرائية هتقل تاني",
+   "bytes": 30528
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "fr-b2-day24-s04",
+   "fr": "L'inflation fait déjà augmenter le coût de la vie.",
+   "ar": "التضخم بيزود تكلفة المعيشة بالفعل",
+   "bytes": 24192
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "fr-b2-day24-s05",
+   "fr": "Beaucoup de petites entreprises ont fait faillite cette année.",
+   "ar": "شركات صغيرة كتير أفلست السنة دي",
+   "bytes": 24768
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "fr-b2-day24-s06",
+   "fr": "Il faut diversifier ses placements pour limiter les risques.",
+   "ar": "لازم نوزع استثماراتنا لتقليل المخاطر",
+   "bytes": 29568
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "fr-b2-day24-s07",
+   "fr": "Toi, tu as des économies ?",
+   "ar": "إنت عندك مدخرات؟",
+   "bytes": 13632
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "fr-b2-day24-s08",
+   "fr": "Un peu. J'aurais dû commencer plus tôt.",
+   "ar": "شوية. كان لازم أبدأ بدري",
+   "bytes": 23232
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "fr-b2-day24-s09",
+   "fr": "Moi, j'ai ouvert un compte d'épargne l'an dernier.",
+   "ar": "أنا فتحت حساب توفير السنة اللي فاتت",
+   "bytes": 25152
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "fr-b2-day24-s10",
+   "fr": "Quel est le taux ?",
+   "ar": "بكام الفايدة؟",
+   "bytes": 11328
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "fr-b2-day24-s11",
+   "fr": "Deux pour cent, ce qui reste faible face à l'inflation.",
+   "ar": "اتنين في المية، وده لسه ضعيف قدام التضخم",
+   "bytes": 26688
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "fr-b2-day24-s12",
+   "fr": "Autrement dit, l'argent perd de la valeur.",
+   "ar": "بمعنى آخر الفلوس بتفقد قيمتها",
+   "bytes": 20352
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "fr-b2-day24-s13",
+   "fr": "D'où l'intérêt d'investir dans l'immobilier.",
+   "ar": "وده سبب الاستثمار في العقارات",
+   "bytes": 21504
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "fr-b2-day24-s14",
+   "fr": "Encore faut-il pouvoir emprunter.",
+   "ar": "بشرط إنك تقدر تقترض",
+   "bytes": 18432
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "fr-b2-day24-s15",
+   "fr": "Les banques sont devenues plus prudentes.",
+   "ar": "البنوك بقت أحذر",
+   "bytes": 19008
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "fr-b2-day24-s16",
+   "fr": "Pourvu que la croissance reprenne l'an prochain !",
+   "ar": "يا رب النمو يرجع السنة الجاية!",
+   "bytes": 20544
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "fr-b2-day24-s17",
+   "fr": "Les analystes pensent qu'elle devrait ralentir.",
+   "ar": "المحللين شايفين إنه هيبطأ",
+   "bytes": 22848
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "fr-b2-day24-s18",
+   "fr": "Dans ce cas, mieux vaut dépenser moins.",
+   "ar": "في الحالة دي الأحسن نصرف أقل",
+   "bytes": 21312
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "fr-b2-day24-s19",
+   "fr": "Je compare toujours les prix avant d'acheter.",
+   "ar": "أنا دايماً بقارن الأسعار قبل الشراء",
+   "bytes": 20544
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "fr-b2-day24-s20",
+   "fr": "Moi aussi, et j'évite les offres trop alléchantes.",
+   "ar": "وأنا كمان، وبتجنب العروض المغرية أوي",
+   "bytes": 26112
+  },
+  {
+   "line": 21,
+   "file": "day24-line021.mp3",
+   "sentence_id": "fr-b2-day24-s21",
+   "fr": "Tu as bien raison. Faisons un budget ensemble ?",
+   "ar": "معاك حق. نعمل ميزانية مع بعض؟",
+   "bytes": 22272
+  },
+  {
+   "line": 22,
+   "file": "day24-line022.mp3",
+   "sentence_id": "fr-b2-day24-s22",
+   "fr": "Avec plaisir, ce week-end.",
+   "ar": "بكل سرور، الويك إند",
+   "bytes": 17088
+  },
+  {
+   "line": 23,
+   "file": "day24-line023.mp3",
+   "sentence_id": "fr-b2-day24-s23",
+   "fr": "Entendu, je prépare un tableau.",
+   "ar": "اتفقنا، هجهز جدول",
+   "bytes": 18432
+  }
+ ]
+}

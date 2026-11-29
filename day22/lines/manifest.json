@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "fr-b2-day22-s01",
+   "fr": "Les élections auront lieu dans trois mois.",
+   "ar": "الانتخابات هتتعمل كمان تلات شهور",
+   "bytes": 20352
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "fr-b2-day22-s02",
+   "fr": "Le candidat a présenté son programme.",
+   "ar": "المرشح قدم برنامجه",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "fr-b2-day22-s03",
+   "fr": "Le parlement a adopté la réforme à la majorité.",
+   "ar": "البرلمان أقر الإصلاح بالأغلبية",
+   "bytes": 28608
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "fr-b2-day22-s04",
+   "fr": "La participation au scrutin était faible.",
+   "ar": "المشاركة في التصويت كانت ضعيفة",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "fr-b2-day22-s05",
+   "fr": "Le président a prononcé un discours très attendu.",
+   "ar": "الرئيس ألقى خطاب منتظر",
+   "bytes": 26112
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "fr-b2-day22-s06",
+   "fr": "Chacun doit s'informer avant de voter.",
+   "ar": "كل واحد لازم يتعرف قبل ما يصوت",
+   "bytes": 22464
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "fr-b2-day22-s07",
+   "fr": "Le débat a duré plus de deux heures.",
+   "ar": "المناظرة استمرت أكتر من ساعتين",
+   "bytes": 21312
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "fr-b2-day22-s08",
+   "fr": "Les députés ont rejeté la proposition.",
+   "ar": "النواب رفضوا الاقتراح",
+   "bytes": 23232
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "fr-b2-day22-s09",
+   "fr": "La démocratie repose sur le respect des différences.",
+   "ar": "الديمقراطية بتقوم على احترام الاختلاف",
+   "bytes": 30144
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "fr-b2-day22-s10",
+   "fr": "Il a promis de lutter contre la corruption.",
+   "ar": "وعد بمحاربة الفساد",
+   "bytes": 23424
+  }
+ ]
+}
