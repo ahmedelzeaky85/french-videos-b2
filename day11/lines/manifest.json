@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "fr-b2-day11-s01",
+   "fr": "En effet, les résultats sont meilleurs que prévu.",
+   "ar": "فعلاً النتايج أحسن من المتوقع",
+   "bytes": 26304
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "fr-b2-day11-s02",
+   "fr": "Par ailleurs, il faut penser au budget.",
+   "ar": "ومن ناحية تانية لازم نفكر في الميزانية",
+   "bytes": 21504
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "fr-b2-day11-s03",
+   "fr": "Ainsi, nous avons décidé de changer de méthode.",
+   "ar": "وبالتالي قررنا نغير الطريقة",
+   "bytes": 28608
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "fr-b2-day11-s04",
+   "fr": "En outre, la société offre une formation gratuite.",
+   "ar": "علاوة على كده الشركة بتقدم تدريب مجاني",
+   "bytes": 27072
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "fr-b2-day11-s05",
+   "fr": "Toutefois, il reste quelques problèmes à régler.",
+   "ar": "ومع ذلك لسه في مشاكل لازم تتحل",
+   "bytes": 23232
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "fr-b2-day11-s06",
+   "fr": "D'une part, c'est utile ; d'autre part, c'est cher.",
+   "ar": "من ناحية مفيد، ومن ناحية غالي",
+   "bytes": 33984
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "fr-b2-day11-s07",
+   "fr": "Quant à moi, je reste optimiste.",
+   "ar": "أما أنا فمتفائل",
+   "bytes": 19968
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "fr-b2-day11-s08",
+   "fr": "Autrement dit, nous n'avons pas le choix.",
+   "ar": "بمعنى آخر مفيش عندنا اختيار",
+   "bytes": 19968
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "fr-b2-day11-s09",
+   "fr": "Dès lors, il est impossible de continuer.",
+   "ar": "من هنا يستحيل نكمل",
+   "bytes": 24192
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "fr-b2-day11-s10",
+   "fr": "Bref, tout s'est bien passé.",
+   "ar": "باختصار كل حاجة مشيت كويس",
+   "bytes": 17472
+  }
+ ]
+}
