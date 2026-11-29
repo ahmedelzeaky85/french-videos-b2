@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "fr-b2-day02-s01",
+   "fr": "Je lui écris afin qu'il comprenne la situation.",
+   "ar": "بكتبله علشان يفهم الموقف",
+   "bytes": 25152
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "fr-b2-day02-s02",
+   "fr": "Parle plus fort pour que tout le monde t'entende.",
+   "ar": "اتكلم أعلى علشان الكل يسمعك",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "fr-b2-day02-s03",
+   "fr": "Il a pris de l'avance de peur d'être en retard.",
+   "ar": "قدّم بدري خوفاً من التأخير",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "fr-b2-day02-s04",
+   "fr": "Nous agissons de manière à éviter les conflits.",
+   "ar": "بنتصرف بشكل يتجنب الخلافات",
+   "bytes": 25344
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "fr-b2-day02-s05",
+   "fr": "Elle craint qu'on ne la critique.",
+   "ar": "بتخاف إن حد ينتقدها",
+   "bytes": 16512
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "fr-b2-day02-s06",
+   "fr": "Je répète afin de ne pas oublier.",
+   "ar": "بكرر علشان مانساش",
+   "bytes": 19392
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "fr-b2-day02-s07",
+   "fr": "Il s'est tu de crainte de la blesser.",
+   "ar": "سكت خوفاً إنه يجرحها",
+   "bytes": 24768
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "fr-b2-day02-s08",
+   "fr": "Écris-le pour qu'il ne soit pas oublié.",
+   "ar": "اكتبه علشان مايتنساش",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "fr-b2-day02-s09",
+   "fr": "Il a menti dans le but de la protéger.",
+   "ar": "كدب بهدف إنه يحميها",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "fr-b2-day02-s10",
+   "fr": "J'ai peur qu'il ne soit trop tard.",
+   "ar": "خايف إن الوقت يكون فات",
+   "bytes": 16128
+  }
+ ]
+}
