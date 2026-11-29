@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "fr-b2-day05-s01",
+   "fr": "La personne à qui je parle est mon professeur.",
+   "ar": "الشخص اللي بكلمه هو مدرسي",
+   "bytes": 21888
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "fr-b2-day05-s02",
+   "fr": "Voici le stylo avec lequel j'écris.",
+   "ar": "ده القلم اللي بكتب بيه",
+   "bytes": 23232
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "fr-b2-day05-s03",
+   "fr": "La raison pour laquelle il est parti reste inconnue.",
+   "ar": "السبب اللي مشي علشانه فضل مجهول",
+   "bytes": 25152
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "fr-b2-day05-s04",
+   "fr": "Les amis auxquels je pense habitent loin.",
+   "ar": "الأصحاب اللي بفكر فيهم ساكنين بعيد",
+   "bytes": 21888
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "fr-b2-day05-s05",
+   "fr": "C'est la rue dans laquelle j'habite.",
+   "ar": "ده الشارع اللي ساكن فيه",
+   "bytes": 16512
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "fr-b2-day05-s06",
+   "fr": "Ce à quoi il s'attendait n'est pas arrivé.",
+   "ar": "اللي كان متوقعه ماحصلش",
+   "bytes": 23232
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "fr-b2-day05-s07",
+   "fr": "Les gens chez qui nous avons dormi étaient adorables.",
+   "ar": "الناس اللي نمنا عندهم كانوا لطاف",
+   "bytes": 26304
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "fr-b2-day05-s08",
+   "fr": "Le projet sur lequel il travaille est ambitieux.",
+   "ar": "المشروع اللي بيشتغل عليه طموح",
+   "bytes": 22848
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "fr-b2-day05-s09",
+   "fr": "Celui qui travaille le plus gagne le plus.",
+   "ar": "اللي بيشتغل أكتر بيكسب أكتر",
+   "bytes": 24768
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "fr-b2-day05-s10",
+   "fr": "Il a raté son train, ce qui l'a énervé.",
+   "ar": "فاته القطر، وده عصّبه",
+   "bytes": 24768
+  }
+ ]
+}
