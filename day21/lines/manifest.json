@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "fr-b2-day21-s01",
+   "fr": "Cette publicité vise surtout les jeunes.",
+   "ar": "الإعلان ده موجه للشباب خصوصاً",
+   "bytes": 22272
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "fr-b2-day21-s02",
+   "fr": "Les soldes commencent la semaine prochaine.",
+   "ar": "التخفيضات بتبدأ الأسبوع الجاي",
+   "bytes": 21312
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "fr-b2-day21-s03",
+   "fr": "Il faut comparer les prix avant d'acheter.",
+   "ar": "لازم نقارن الأسعار قبل الشراء",
+   "bytes": 23232
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "fr-b2-day21-s04",
+   "fr": "Ce produit est garanti deux ans.",
+   "ar": "المنتج ده عليه ضمان سنتين",
+   "bytes": 20928
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "fr-b2-day21-s05",
+   "fr": "Méfiez-vous des offres trop alléchantes.",
+   "ar": "خدوا بالكم من العروض المغرية أوي",
+   "bytes": 21504
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "fr-b2-day21-s06",
+   "fr": "La consommation responsable est en hausse.",
+   "ar": "الاستهلاك المسؤول في زيادة",
+   "bytes": 23808
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "fr-b2-day21-s07",
+   "fr": "L'emballage plastique est de plus en plus critiqué.",
+   "ar": "التغليف البلاستيك بيتنتقد أكتر وأكتر",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "fr-b2-day21-s08",
+   "fr": "J'ai commandé ce produit en ligne et j'attends la livraison.",
+   "ar": "طلبت المنتج ده أونلاين وبستنى التوصيل",
+   "bytes": 28608
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "fr-b2-day21-s09",
+   "fr": "Le service après-vente m'a remboursé.",
+   "ar": "خدمة ما بعد البيع رجعتلي فلوسي",
+   "bytes": 19584
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "fr-b2-day21-s10",
+   "fr": "Les marques cherchent à fidéliser leurs clients.",
+   "ar": "الماركات بتحاول تحافظ على عملائها",
+   "bytes": 23424
+  }
+ ]
+}

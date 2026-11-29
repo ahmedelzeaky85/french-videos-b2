@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "fr-b2-day19-s01",
+   "fr": "Ce roman raconte l'histoire d'une famille déchirée.",
+   "ar": "الرواية دي بتحكي قصة عيلة ممزقة",
+   "bytes": 26112
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "fr-b2-day19-s02",
+   "fr": "L'auteur y décrit la société de son époque.",
+   "ar": "المؤلف بيصف فيها مجتمع عصره",
+   "bytes": 25152
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "fr-b2-day19-s03",
+   "fr": "Le héros se heurte à de nombreux obstacles.",
+   "ar": "البطل بيصطدم بعقبات كتير",
+   "bytes": 20928
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "fr-b2-day19-s04",
+   "fr": "Le style de cet écrivain est à la fois simple et poétique.",
+   "ar": "أسلوب الكاتب ده بسيط وشاعري في نفس الوقت",
+   "bytes": 35712
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "fr-b2-day19-s05",
+   "fr": "J'ai été touché par la fin du livre.",
+   "ar": "تأثرت بنهاية الكتاب",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "fr-b2-day19-s06",
+   "fr": "Cette pièce de théâtre a été jouée mille fois.",
+   "ar": "المسرحية دي اتمثلت ألف مرة",
+   "bytes": 25344
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "fr-b2-day19-s07",
+   "fr": "Le poète évoque la nostalgie de l'enfance.",
+   "ar": "الشاعر بيذكر الحنين للطفولة",
+   "bytes": 22848
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "fr-b2-day19-s08",
+   "fr": "Il a reçu le prix pour l'ensemble de son œuvre.",
+   "ar": "خد الجايزة عن مجمل أعماله",
+   "bytes": 24384
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "fr-b2-day19-s09",
+   "fr": "La traduction rend mal l'humour du texte.",
+   "ar": "الترجمة مابتنقلش فكاهة النص كويس",
+   "bytes": 24192
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "fr-b2-day19-s10",
+   "fr": "Ce livre se lit d'une traite.",
+   "ar": "الكتاب ده بيتقرا في جلسة واحدة",
+   "bytes": 19392
+  }
+ ]
+}
