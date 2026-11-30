@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 11,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Bref, tout s'est bien passé.",
    "ar": "باختصار كل حاجة مشيت كويس",
    "bytes": 17472
+  },
+  {
+   "line": 11,
+   "file": "day11-line011.mp3",
+   "sentence_id": "fr-b2-day11-s11",
+   "fr": "Par conséquent, il faut revoir notre stratégie.",
+   "ar": "وبالتالي لازم نراجع استراتيجيتنا",
+   "bytes": 26112
+  },
+  {
+   "line": 12,
+   "file": "day11-line012.mp3",
+   "sentence_id": "fr-b2-day11-s12",
+   "fr": "Néanmoins, les résultats restent encourageants.",
+   "ar": "ومع ذلك النتايج لسه مشجعة",
+   "bytes": 24384
+  },
+  {
+   "line": 13,
+   "file": "day11-line013.mp3",
+   "sentence_id": "fr-b2-day11-s13",
+   "fr": "D'une part, c'est coûteux ; d'autre part, c'est efficace.",
+   "ar": "من ناحية غالي ومن ناحية فعال",
+   "bytes": 33408
+  },
+  {
+   "line": 14,
+   "file": "day11-line014.mp3",
+   "sentence_id": "fr-b2-day11-s14",
+   "fr": "En revanche, les ventes ont baissé.",
+   "ar": "في المقابل المبيعات نزلت",
+   "bytes": 21504
+  },
+  {
+   "line": 15,
+   "file": "day11-line015.mp3",
+   "sentence_id": "fr-b2-day11-s15",
+   "fr": "Autrement dit, nous devons agir vite.",
+   "ar": "بمعنى تاني لازم نتحرك بسرعة",
+   "bytes": 21504
   }
  ]
 }
