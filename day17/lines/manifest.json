@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 17,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Il a fait appel de la décision.",
    "ar": "استأنف الحكم",
    "bytes": 16512
+  },
+  {
+   "line": 11,
+   "file": "day17-line011.mp3",
+   "sentence_id": "fr-b2-day17-s11",
+   "fr": "Il est interdit de fumer dans les lieux publics.",
+   "ar": "ممنوع التدخين في الأماكن العامة",
+   "bytes": 24384
+  },
+  {
+   "line": 12,
+   "file": "day17-line012.mp3",
+   "sentence_id": "fr-b2-day17-s12",
+   "fr": "Le tribunal a rendu son jugement hier.",
+   "ar": "المحكمة أصدرت حكمها إمبارح",
+   "bytes": 26112
+  },
+  {
+   "line": 13,
+   "file": "day17-line013.mp3",
+   "sentence_id": "fr-b2-day17-s13",
+   "fr": "Chacun a le droit de s'exprimer librement.",
+   "ar": "كل واحد من حقه يعبر بحرية",
+   "bytes": 25152
+  },
+  {
+   "line": 14,
+   "file": "day17-line014.mp3",
+   "sentence_id": "fr-b2-day17-s14",
+   "fr": "L'accusé a plaidé non coupable.",
+   "ar": "المتهم أنكر التهمة",
+   "bytes": 21312
+  },
+  {
+   "line": 15,
+   "file": "day17-line015.mp3",
+   "sentence_id": "fr-b2-day17-s15",
+   "fr": "Les lois doivent être les mêmes pour tous.",
+   "ar": "القوانين لازم تكون واحدة للكل",
+   "bytes": 23808
   }
  ]
 }
