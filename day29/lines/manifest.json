@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 29,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Ce roman se lit avec plaisir.",
    "ar": "الرواية دي بتتقرا بمتعة",
    "bytes": 18432
+  },
+  {
+   "line": 11,
+   "file": "day29-line011.mp3",
+   "sentence_id": "fr-b2-day29-s11",
+   "fr": "Nous avons fait de gros progrès ensemble.",
+   "ar": "عملنا تقدم كبير مع بعض",
+   "bytes": 22464
+  },
+  {
+   "line": 12,
+   "file": "day29-line012.mp3",
+   "sentence_id": "fr-b2-day29-s12",
+   "fr": "Il faut continuer à pratiquer chaque jour.",
+   "ar": "لازم نكمل نمارس كل يوم",
+   "bytes": 25152
+  },
+  {
+   "line": 13,
+   "file": "day29-line013.mp3",
+   "sentence_id": "fr-b2-day29-s13",
+   "fr": "Les efforts finissent toujours par payer.",
+   "ar": "المجهود في الآخر بيأتي بثماره",
+   "bytes": 23232
+  },
+  {
+   "line": 14,
+   "file": "day29-line014.mp3",
+   "sentence_id": "fr-b2-day29-s14",
+   "fr": "Vous maîtrisez maintenant les structures avancées.",
+   "ar": "دلوقتي بتتقن التراكيب المتقدمة",
+   "bytes": 21888
+  },
+  {
+   "line": 15,
+   "file": "day29-line015.mp3",
+   "sentence_id": "fr-b2-day29-s15",
+   "fr": "Rendez-vous au niveau suivant !",
+   "ar": "نتقابل في المستوى الجاي!",
+   "bytes": 17664
   }
  ]
 }

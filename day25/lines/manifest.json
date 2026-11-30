@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 25,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Il est tombé dans les pommes.",
    "ar": "أغمي عليه",
    "bytes": 14784
+  },
+  {
+   "line": 11,
+   "file": "day25-line011.mp3",
+   "sentence_id": "fr-b2-day25-s11",
+   "fr": "Il a un coup de foudre pour cette ville.",
+   "ar": "وقع في حب المدينة دي",
+   "bytes": 28032
+  },
+  {
+   "line": 12,
+   "file": "day25-line012.mp3",
+   "sentence_id": "fr-b2-day25-s12",
+   "fr": "Ça ne casse pas trois pattes à un canard.",
+   "ar": "ده مش حاجة مميزة",
+   "bytes": 19008
+  },
+  {
+   "line": 13,
+   "file": "day25-line013.mp3",
+   "sentence_id": "fr-b2-day25-s13",
+   "fr": "Il a le cafard depuis hier.",
+   "ar": "هو حزين من إمبارح",
+   "bytes": 18624
+  },
+  {
+   "line": 14,
+   "file": "day25-line014.mp3",
+   "sentence_id": "fr-b2-day25-s14",
+   "fr": "Elle a posé un lapin à son ami.",
+   "ar": "خلفت وعدها مع صاحبها",
+   "bytes": 22464
+  },
+  {
+   "line": 15,
+   "file": "day25-line015.mp3",
+   "sentence_id": "fr-b2-day25-s15",
+   "fr": "C'est la goutte d'eau qui fait déborder le vase.",
+   "ar": "دي القشة اللي قصمت ظهر البعير",
+   "bytes": 26688
   }
  ]
 }
