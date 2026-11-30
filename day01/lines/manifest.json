@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 1,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Quoi qu'il arrive, je serai à tes côtés.",
    "ar": "مهما حصل هكون جنبك",
    "bytes": 20928
+  },
+  {
+   "line": 11,
+   "file": "day01-line011.mp3",
+   "sentence_id": "fr-b2-day01-s11",
+   "fr": "Si j'avais su, je ne serais pas venu.",
+   "ar": "لو كنت عرفت ما كنتش جيت",
+   "bytes": 20544
+  },
+  {
+   "line": 12,
+   "file": "day01-line012.mp3",
+   "sentence_id": "fr-b2-day01-s12",
+   "fr": "Pourvu qu'il fasse beau, nous irons à la plage.",
+   "ar": "طالما الجو حلو هنروح البحر",
+   "bytes": 22848
+  },
+  {
+   "line": 13,
+   "file": "day01-line013.mp3",
+   "sentence_id": "fr-b2-day01-s13",
+   "fr": "Au cas où tu serais en retard, appelle-moi.",
+   "ar": "في حالة تأخرت كلمني",
+   "bytes": 23232
+  },
+  {
+   "line": 14,
+   "file": "day01-line014.mp3",
+   "sentence_id": "fr-b2-day01-s14",
+   "fr": "À moins qu'il ne pleuve, la fête aura lieu dehors.",
+   "ar": "إلا لو أمطرت الحفلة هتبقى بره",
+   "bytes": 28032
+  },
+  {
+   "line": 15,
+   "file": "day01-line015.mp3",
+   "sentence_id": "fr-b2-day01-s15",
+   "fr": "Sous réserve de votre accord, nous signerons demain.",
+   "ar": "بشرط موافقتكم هنوقع بكره",
+   "bytes": 26112
   }
  ]
 }

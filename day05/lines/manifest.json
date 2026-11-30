@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 5,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Il a raté son train, ce qui l'a énervé.",
    "ar": "فاته القطر، وده عصّبه",
    "bytes": 24768
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "fr-b2-day05-s11",
+   "fr": "Le quartier dans lequel j'habite est très calme.",
+   "ar": "الحي اللي بسكن فيه هادي جدا",
+   "bytes": 26688
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "fr-b2-day05-s12",
+   "fr": "Voici le projet auquel je tiens le plus.",
+   "ar": "ده المشروع اللي أهتم بيه أكتر",
+   "bytes": 25152
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "fr-b2-day05-s13",
+   "fr": "Les amis avec lesquels je voyage sont drôles.",
+   "ar": "الأصحاب اللي بسافر معاهم مضحكين",
+   "bytes": 28224
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "fr-b2-day05-s14",
+   "fr": "C'est une chose dont je suis fier.",
+   "ar": "ده حاجة أنا فخور بيها",
+   "bytes": 18624
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "fr-b2-day05-s15",
+   "fr": "La raison pour laquelle il part reste floue.",
+   "ar": "السبب اللي بيسافر عشانه لسه مش واضح",
+   "bytes": 25344
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 3,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Plus il vieillit, plus il devient sage.",
    "ar": "كل ما يكبر بيبقى أحكم",
    "bytes": 24768
+  },
+  {
+   "line": 11,
+   "file": "day03-line011.mp3",
+   "sentence_id": "fr-b2-day03-s11",
+   "fr": "Elle est aussi compétente que son collègue.",
+   "ar": "هي كفؤة قد زميلها",
+   "bytes": 20544
+  },
+  {
+   "line": 12,
+   "file": "day03-line012.mp3",
+   "sentence_id": "fr-b2-day03-s12",
+   "fr": "Moins je dors, plus je suis fatigué.",
+   "ar": "كل ما أنام أقل أتعب أكتر",
+   "bytes": 25152
+  },
+  {
+   "line": 13,
+   "file": "day03-line013.mp3",
+   "sentence_id": "fr-b2-day03-s13",
+   "fr": "Ce film est bien meilleur que le précédent.",
+   "ar": "الفيلم ده أحسن بكتير من اللي قبله",
+   "bytes": 21312
+  },
+  {
+   "line": 14,
+   "file": "day03-line014.mp3",
+   "sentence_id": "fr-b2-day03-s14",
+   "fr": "De plus en plus de gens travaillent à distance.",
+   "ar": "ناس أكتر وأكتر بتشتغل عن بعد",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day03-line015.mp3",
+   "sentence_id": "fr-b2-day03-s15",
+   "fr": "C'est de loin la meilleure solution.",
+   "ar": "دي أحسن حل بفارق كبير",
+   "bytes": 22464
   }
  ]
 }
