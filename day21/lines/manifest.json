@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 21,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Les marques cherchent à fidéliser leurs clients.",
    "ar": "الماركات بتحاول تحافظ على عملائها",
    "bytes": 23424
+  },
+  {
+   "line": 11,
+   "file": "day21-line011.mp3",
+   "sentence_id": "fr-b2-day21-s11",
+   "fr": "Cette marque cible une clientèle jeune.",
+   "ar": "الماركة دي بتستهدف عملاء شباب",
+   "bytes": 24384
+  },
+  {
+   "line": 12,
+   "file": "day21-line012.mp3",
+   "sentence_id": "fr-b2-day21-s12",
+   "fr": "Les soldes commencent le mois prochain.",
+   "ar": "التخفيضات بتبدأ الشهر الجاي",
+   "bytes": 20352
+  },
+  {
+   "line": 13,
+   "file": "day21-line013.mp3",
+   "sentence_id": "fr-b2-day21-s13",
+   "fr": "Nous achetons parfois sans réfléchir.",
+   "ar": "أحيانا بنشتري من غير تفكير",
+   "bytes": 22848
+  },
+  {
+   "line": 14,
+   "file": "day21-line014.mp3",
+   "sentence_id": "fr-b2-day21-s14",
+   "fr": "La publicité influence nos habitudes.",
+   "ar": "الإعلان بيأثر في عاداتنا",
+   "bytes": 24768
+  },
+  {
+   "line": 15,
+   "file": "day21-line015.mp3",
+   "sentence_id": "fr-b2-day21-s15",
+   "fr": "Il faut comparer les prix avant d'acheter.",
+   "ar": "لازم نقارن الأسعار قبل الشراء",
+   "bytes": 21888
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 20,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "L'éducation façonne notre manière de penser.",
    "ar": "التعليم بيشكل طريقة تفكيرنا",
    "bytes": 23808
+  },
+  {
+   "line": 11,
+   "file": "day20-line011.mp3",
+   "sentence_id": "fr-b2-day20-s11",
+   "fr": "Chacun est libre de ses choix.",
+   "ar": "كل واحد حر في اختياراته",
+   "bytes": 19584
+  },
+  {
+   "line": 12,
+   "file": "day20-line012.mp3",
+   "sentence_id": "fr-b2-day20-s12",
+   "fr": "Le respect est la base de toute relation.",
+   "ar": "الاحترام أساس أي علاقة",
+   "bytes": 24768
+  },
+  {
+   "line": 13,
+   "file": "day20-line013.mp3",
+   "sentence_id": "fr-b2-day20-s13",
+   "fr": "Il faut défendre ses valeurs sans les imposer.",
+   "ar": "لازم ندافع عن قيمنا من غير ما نفرضها",
+   "bytes": 28032
+  },
+  {
+   "line": 14,
+   "file": "day20-line014.mp3",
+   "sentence_id": "fr-b2-day20-s14",
+   "fr": "La justice sociale reste un idéal à atteindre.",
+   "ar": "العدالة الاجتماعية لسه مثل أعلى نسعى له",
+   "bytes": 28032
+  },
+  {
+   "line": 15,
+   "file": "day20-line015.mp3",
+   "sentence_id": "fr-b2-day20-s15",
+   "fr": "Les mentalités changent lentement.",
+   "ar": "العقليات بتتغير ببطء",
+   "bytes": 20544
   }
  ]
 }

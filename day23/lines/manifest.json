@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 23,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "J'ai du mal à croire ce qui m'arrive.",
    "ar": "بصعوبة بصدق اللي بيحصلي",
    "bytes": 22272
+  },
+  {
+   "line": 11,
+   "file": "day23-line011.mp3",
+   "sentence_id": "fr-b2-day23-s11",
+   "fr": "J'étais ravi de vous revoir.",
+   "ar": "كنت مبسوط إني شفتكم تاني",
+   "bytes": 16512
+  },
+  {
+   "line": 12,
+   "file": "day23-line012.mp3",
+   "sentence_id": "fr-b2-day23-s12",
+   "fr": "Cette nouvelle m'a rendu triste.",
+   "ar": "الخبر ده حزنني",
+   "bytes": 19392
+  },
+  {
+   "line": 13,
+   "file": "day23-line013.mp3",
+   "sentence_id": "fr-b2-day23-s13",
+   "fr": "Elle ne cache pas sa déception.",
+   "ar": "مش بتخبي خيبة أملها",
+   "bytes": 19584
+  },
+  {
+   "line": 14,
+   "file": "day23-line014.mp3",
+   "sentence_id": "fr-b2-day23-s14",
+   "fr": "Je suis soulagé que tout soit fini.",
+   "ar": "أنا مرتاح إن كل حاجة خلصت",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day23-line015.mp3",
+   "sentence_id": "fr-b2-day23-s15",
+   "fr": "Il était fou de joie.",
+   "ar": "كان فرحان جدا",
+   "bytes": 15744
   }
  ]
 }

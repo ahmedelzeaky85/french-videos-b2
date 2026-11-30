@@ -1,7 +1,7 @@
 {
  "level": "b2",
  "day": 22,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Il a promis de lutter contre la corruption.",
    "ar": "وعد بمحاربة الفساد",
    "bytes": 23424
+  },
+  {
+   "line": 11,
+   "file": "day22-line011.mp3",
+   "sentence_id": "fr-b2-day22-s11",
+   "fr": "Le candidat a présenté son programme hier soir.",
+   "ar": "المرشح قدم برنامجه إمبارح بالليل",
+   "bytes": 32064
+  },
+  {
+   "line": 12,
+   "file": "day22-line012.mp3",
+   "sentence_id": "fr-b2-day22-s12",
+   "fr": "Les électeurs se rendront aux urnes dimanche.",
+   "ar": "الناخبين هيروحوا للصناديق يوم الأحد",
+   "bytes": 26112
+  },
+  {
+   "line": 13,
+   "file": "day22-line013.mp3",
+   "sentence_id": "fr-b2-day22-s13",
+   "fr": "Le débat portait sur l'éducation.",
+   "ar": "النقاش كان عن التعليم",
+   "bytes": 25152
+  },
+  {
+   "line": 14,
+   "file": "day22-line014.mp3",
+   "sentence_id": "fr-b2-day22-s14",
+   "fr": "L'opposition critique la réforme.",
+   "ar": "المعارضة بتنتقد الإصلاح",
+   "bytes": 22848
+  },
+  {
+   "line": 15,
+   "file": "day22-line015.mp3",
+   "sentence_id": "fr-b2-day22-s15",
+   "fr": "Le parti a obtenu la majorité des sièges.",
+   "ar": "الحزب حصل على أغلبية المقاعد",
+   "bytes": 26112
   }
  ]
 }
